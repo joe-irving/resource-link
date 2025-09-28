@@ -9,7 +9,26 @@
 	display: flex;
 	.wp-block-create-block-resource-link-icon {
 		svg {
-			width: 100px;
+			width: 3em;
+			path {
+				fill: var(--wp--preset--color--accent-3);
+				transition: fill .3s ease-in-out;
+				&:hover {
+					fill: rgb(0, 194, 239);
+				}
+			}
+		}
+	}
+	h3 {
+		margin-top: 0;
+	}
+	.resource-read-more {
+		font-size: 0.8em;
+		color: var(--wp--preset--color--accent-3);
+		text-transform: uppercase;
+		text-decoration: none;
+		&:target {
+			text-decoration: underline;
 		}
 	}
 }

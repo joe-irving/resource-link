@@ -59,7 +59,7 @@ registerBlockType( metadata.name, {
 					</div>
 					<div>
 						<h3>{ resource.title }</h3>
-						<a href="<?php echo $resource_link ?>">Read More</a>
+						<a class="resource-read-more" href="<?php echo $resource_link ?>">Click to view</a>
 					</div>
 				</div>
 			)
