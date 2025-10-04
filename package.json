@@ -1,8 +1,8 @@
 {
 	"name": "resource-link",
 	"version": "0.1.0",
-	"description": "Example block scaffolded with Create Block tool.",
-	"author": "The WordPress Contributors",
+	"description": "A simple block to create a resource link to a external link or file.",
+	"author": "joe-irving",
 	"license": "GPL-2.0-or-later",
 	"main": "build/index.js",
 	"scripts": {
